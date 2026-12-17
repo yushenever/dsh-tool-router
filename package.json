@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "description": "Pick the tools a task needs before it starts: rule-first + small-LLM fallback tool router for DeepSeek Harness, trimming unused tool schemas out of the context.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yushenever/dsh-tool-router.git"
+  },
   "type": "module",
   "main": "./index.js",
   "exports": {

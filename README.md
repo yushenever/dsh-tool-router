@@ -39,7 +39,7 @@ DSH 的 profile 装得越多，注册的工具就越多：MCP、网页/浏览器
 
 **方式 A：本地目录** —— DSH 设置 → 插件 → 添加插件，选择本仓库目录。
 
-**方式 B：GitHub** —— 插件管理里用仓库地址（`https://github.com/yushenever/dsh-tool-router`）。
+**方式 B：GitHub** —— 插件管理里用仓库地址（`https://github.com/yushenever/dsh-tool-router`，发布后）。
 
 > 依赖 DSH `^0.3.0-rc.2`。LLM 兜底需要至少一个可用模型路由；默认用 `ollama/qwen3:8b`（需要本地 Ollama 和该模型），可在配置里换。
 
