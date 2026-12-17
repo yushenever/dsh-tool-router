@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- A funnel: many inputs at the top, a single routed output at the bottom. -->
+  <path d="M5 7h26l-9.5 11v10.5l-7-3.5V18L5 7z" fill="none" stroke="#3F7CAC" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="11" cy="5.5" r="1.6" fill="#3F7CAC"/>
+  <circle cx="18" cy="5.5" r="1.6" fill="#3F7CAC"/>
+  <circle cx="25" cy="5.5" r="1.6" fill="#3F7CAC"/>
+  <circle cx="18" cy="31" r="2.2" fill="#3F7CAC"/>
+</svg>

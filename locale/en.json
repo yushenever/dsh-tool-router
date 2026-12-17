@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool router",
+    "description": "Pick the tools a task needs before it starts. At the first user message of a session, the router maps the task to tool groups with keyword rules (a small LLM chooses when no rule matches) and restricts the agent to that subset, so unused tool schemas are never sent in the context."
+  }
+}

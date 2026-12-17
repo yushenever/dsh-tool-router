@@ -1,0 +1,17 @@
+# dsh-tool-router — choose the tools a task needs before it starts.
+#
+# Inserts one Host plugin row. It listens for the first user message of a
+# session, classifies the task (keyword rules first, a small LLM as fallback),
+# and restricts the agent scope to the matching tool groups, so unused tool
+# schemas never enter the model context.
+- insert:
+    - id: tool-router
+      name: dsh-tool-router
+      config:
+        enabled: true
+        planner:
+          enabled: true
+          provider: ollama
+          model: qwen3:8b
+          maxTokens: 256
+          timeoutMs: 60000
